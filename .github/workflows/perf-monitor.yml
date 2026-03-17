@@ -8,6 +8,7 @@ on:
 jobs:
   performance-check:
     runs-on: ubuntu-latest
+    environment: WEB
 
     steps:
       - name: Checkout repository
